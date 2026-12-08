@@ -3,6 +3,7 @@
   "rootNamespace": "Immersive.Foundation.Tests.Timing",
   "references": [
     "Immersive.Foundation.Runtime",
+    "Immersive.Foundation.Timing.Unity",
     "UnityEngine.TestRunner",
     "UnityEditor.TestRunner"
   ],

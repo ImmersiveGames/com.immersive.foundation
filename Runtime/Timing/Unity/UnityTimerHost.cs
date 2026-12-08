@@ -6,6 +6,7 @@ namespace Immersive.Foundation.Timing.Unity
     /// <summary>
     /// Advances explicitly registered Foundation timers from Unity frame time.
     /// </summary>
+    [AddComponentMenu("Immersive Foundation/Timing/Foundation Timer Updater")]
     public sealed class UnityTimerHost : MonoBehaviour
     {
         private readonly TimerScheduler _scheduler = new TimerScheduler();

@@ -2,6 +2,11 @@
 
 All notable changes to this package are documented in this file.
 
+## [0.3.1] - 2026-12-08
+
+- Gives the Unity timer host the design-facing Inspector title and Add Component entry `Foundation Timer Updater`, while preserving its C# type and timer behavior.
+- Adds an Editor regression that checks the title of an attached Unity timer host.
+
 ## [0.3.0] - 2026-11-25
 
 - Added engine-independent Countdown, Stopwatch, and Frequency timers with explicit scheduler ownership.
